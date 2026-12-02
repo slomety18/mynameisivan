@@ -117,4 +117,13 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Гордон Фрімен
+• Освіта: доктор філософії (PhD) Массачусетського технологічного інституту (MIT).
+• Походження та вік: родом із Сіетла (США)  27 років.
+• Місце роботи: Сектор C (лабораторія аномальних матеріалів) у дослідницькому комплексі «Чорна Меза».
+• мовчазний протагоніст — не вимовляє жодного слова.
+
+</value>
+  </data>
 </root>
