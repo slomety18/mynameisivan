@@ -38,6 +38,7 @@
             // button1
             // 
             this.button1.BackgroundImage = global::Homework123.Properties.Resources.rusted_metal_texture_1084_96;
+            this.button1.Font = new System.Drawing.Font("Impact", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.button1.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button1.Location = new System.Drawing.Point(575, 34);
             this.button1.Name = "button1";
@@ -61,16 +62,21 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(0, 0);
+            this.button2.BackgroundImage = global::Homework123.Properties.Resources.rusted_metal_texture_1084_96;
+            this.button2.Font = new System.Drawing.Font("Impact", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button2.Location = new System.Drawing.Point(42, 34);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(75, 23);
+            this.button2.Size = new System.Drawing.Size(201, 61);
             this.button2.TabIndex = 2;
-            this.button2.Text = "button2";
+            this.button2.Text = "Повернутися";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // button3
             // 
             this.button3.BackgroundImage = global::Homework123.Properties.Resources.rusted_metal_texture_1084_96;
+            this.button3.Font = new System.Drawing.Font("Impact", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button3.ForeColor = System.Drawing.SystemColors.WindowText;
             this.button3.Location = new System.Drawing.Point(300, 34);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(201, 61);

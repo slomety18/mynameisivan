@@ -144,6 +144,16 @@ namespace Homework123.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Test_chamber {
+            get {
+                object obj = ResourceManager.GetObject("Test_chamber", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap THE_Gordon_Freeman {
             get {
                 object obj = ResourceManager.GetObject("THE_Gordon_Freeman", resourceCulture);
@@ -158,6 +168,16 @@ namespace Homework123.Properties {
             get {
                 object obj = ResourceManager.GetObject("weathered-rusty-metal-sign-plate-isolated-white-background-generative-ai_437323-1" +
                         "0003", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Знімок_екрана_2026_12_03_191320 {
+            get {
+                object obj = ResourceManager.GetObject("Знімок екрана 2026-12-03 191320", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
